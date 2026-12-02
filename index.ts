@@ -4,8 +4,12 @@ export const truncate = (
 ): string => {
   const characters = Array.from(text);
   const limit = Math.max(0, Math.trunc(length));
-  if (characters.length <= limit) return text;
-  if (limit === 0) return "";
+  if (characters.length <= limit) {
+    return text;
+  }
+  if (limit === 0) {
+    return "";
+  }
   return characters.slice(0, limit - 1).join("") + "…";
 }
 
