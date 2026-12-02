@@ -2,6 +2,7 @@ import {
   expect,
   test,
 } from "bun:test";
+
 import {
   truncate,
 } from "./index";
