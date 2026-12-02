@@ -13,6 +13,7 @@ export default [{
     "@stylistic": stylistic,
   },
   rules: {
+    curly: ["error", "all"],
     "@stylistic/list-style": ["error", {
       overrides: {
         "{}": "off",
