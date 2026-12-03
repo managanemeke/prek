@@ -8,6 +8,9 @@ const noComments: Rule.RuleModule = {
       Program() {
         for (const comment of
           context.sourceCode.getAllComments()) {
+          if (!comment.loc) {
+            continue;
+          }
           context.report({
             loc: comment.loc,
             message: "Remove this comment.",
