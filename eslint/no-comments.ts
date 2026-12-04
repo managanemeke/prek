@@ -2,7 +2,7 @@ import type {
   Rule,
 } from "eslint";
 
-const noComments: Rule.RuleModule = {
+const rule: Rule.RuleModule = {
   create(context) {
     return {
       Program() {
@@ -21,4 +21,4 @@ const noComments: Rule.RuleModule = {
   },
 };
 
-export default noComments;
+export default rule;

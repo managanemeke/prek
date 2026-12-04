@@ -2,7 +2,9 @@ import stylistic from "@stylistic/eslint-plugin";
 import ts from "@typescript-eslint/eslint-plugin";
 import parser from "@typescript-eslint/parser";
 import unicorn from "eslint-plugin-unicorn";
-import noComments from "./eslint/no-comments.ts";
+import {
+  noComments,
+} from "./eslint/index.ts";
 
 const onePerLine = {
   singleLine: {
