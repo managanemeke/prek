@@ -50,8 +50,16 @@ export default [{
     ],
     "@stylistic/padding-line-between-statements": [
       "error",
-      { blankLine: "always", prev: "import", next: "*" },
-      { blankLine: "any", prev: "import", next: "import" },
+      {
+        blankLine: "always",
+        prev: "import",
+        next: "*",
+      },
+      {
+        blankLine: "any",
+        prev: "import",
+        next: "import",
+      },
     ],
     "@stylistic/list-style": ["error", {
       overrides: {
