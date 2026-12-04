@@ -1,4 +1,5 @@
 import stylistic from "@stylistic/eslint-plugin";
+import ts from "@typescript-eslint/eslint-plugin";
 import parser from "@typescript-eslint/parser";
 import unicorn from "eslint-plugin-unicorn";
 import noComments from "./eslint/no-comments.ts";
@@ -25,6 +26,7 @@ export default [{
   },
   plugins: {
     "@stylistic": stylistic,
+    "@typescript-eslint": ts,
     unicorn,
     local: {
       rules: {
@@ -33,6 +35,20 @@ export default [{
     },
   },
   rules: {
+    "@typescript-eslint/naming-convention": [
+      "error", {
+        selector: [
+          "variable",
+          "function",
+          "class",
+        ],
+        format: null,
+        custom: {
+          regex: "^(?:[a-z]+|[A-Z][a-z]*|[A-Z]+)$",
+          match: true,
+        },
+      },
+    ],
     "local/no-comments": "error",
     "unicorn/name-replacements": [
       "error",
