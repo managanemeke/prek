@@ -15,7 +15,11 @@ export default [{
   plugins: {
     "@stylistic": stylistic,
     unicorn,
-    local: { rules: { "no-comments": noComments } },
+    local: {
+      rules: {
+        "no-comments": noComments,
+      },
+    },
   },
   rules: {
     "local/no-comments": "error",
