@@ -61,14 +61,17 @@ export default [{
         next: "import",
       },
     ],
-    "@stylistic/list-style": ["error", {
-      overrides: {
-        "{}": "off",
-        "[]": "off",
-        "()": "off",
-        "<>": "off",
-        ImportDeclaration: onePerLine,
+    "@stylistic/list-style": [
+      "error",
+      {
+        overrides: {
+          "{}": "off",
+          "[]": "off",
+          "()": "off",
+          "<>": "off",
+          ImportDeclaration: onePerLine,
+        },
       },
-    }],
+    ],
   },
 }];
