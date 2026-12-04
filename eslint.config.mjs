@@ -13,9 +13,16 @@ const onePerLine = {
 };
 
 export default [{
-  files: ["**/*.ts", "**/*.tsx"],
-  languageOptions: { parser },
-  linterOptions: { noInlineConfig: true },
+  files: [
+    "**/*.ts",
+    "**/*.tsx",
+  ],
+  languageOptions: {
+    parser,
+  },
+  linterOptions: {
+    noInlineConfig: true,
+  },
   plugins: {
     "@stylistic": stylistic,
     unicorn,
