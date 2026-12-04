@@ -34,14 +34,20 @@ export default [{
   },
   rules: {
     "local/no-comments": "error",
-    "unicorn/name-replacements": ["error", {
-      checkFilenames: true,
-      checkShorthandProperties: true,
-      replacements: {
-        props: false,
+    "unicorn/name-replacements": [
+      "error",
+      {
+        checkFilenames: true,
+        checkShorthandProperties: true,
+        replacements: {
+          props: false,
+        },
       },
-    }],
-    curly: ["error", "all"],
+    ],
+    curly: [
+      "error",
+      "all",
+    ],
     "@stylistic/padding-line-between-statements": [
       "error",
       { blankLine: "always", prev: "import", next: "*" },
