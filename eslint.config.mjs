@@ -4,8 +4,12 @@ import unicorn from "eslint-plugin-unicorn";
 import noComments from "./eslint/no-comments.ts";
 
 const onePerLine = {
-  singleLine: { maxItems: 0 },
-  multiLine: { minItems: 1 },
+  singleLine: {
+    maxItems: 0,
+  },
+  multiLine: {
+    minItems: 1,
+  },
 };
 
 export default [{
