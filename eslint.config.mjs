@@ -3,6 +3,7 @@ import ts from "@typescript-eslint/eslint-plugin";
 import parser from "@typescript-eslint/parser";
 import unicorn from "eslint-plugin-unicorn";
 import {
+  limitedBodies,
   noComments,
 } from "./eslint/index.ts";
 
@@ -32,6 +33,7 @@ export default [{
     unicorn,
     local: {
       rules: {
+        "limited-bodies": limitedBodies,
         "no-comments": noComments,
       },
     },
@@ -51,6 +53,7 @@ export default [{
         },
       },
     ],
+    "local/limited-bodies": "error",
     "local/no-comments": "error",
     "unicorn/name-replacements": [
       "error",
