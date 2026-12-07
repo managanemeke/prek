@@ -4,20 +4,16 @@ import type {
 
 const rule: Rule.RuleModule = {
   create(context) {
-    return {
-      Program() {
-        for (const comment of
-          context.sourceCode.getAllComments()) {
-          if (!comment.loc) {
-            continue;
-          }
-          context.report({
-            loc: comment.loc,
-            message: "Remove this comment.",
-          });
-        }
-      },
-    };
+    const comments = context.sourceCode.getAllComments();
+    for (const comment of comments) {
+      if (comment.loc) {
+        context.report({
+          loc: comment.loc,
+          message: "Remove this comment.",
+        });
+      }
+    }
+    return {};
   },
 };
 
