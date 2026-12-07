@@ -1,1 +1,3 @@
-export { default as noComments } from "./no-comments.ts";
+export {
+  default as noComments,
+} from "./no-comments.ts";
