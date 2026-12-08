@@ -4,13 +4,13 @@ default: list
 
 install:
   @bun install
-  @prek install
+  @prek --config prek/.pre-commit-config.yaml install
 
 list:
   @just --list
 
 prek: install
-  @prek run
+  @prek --config prek/.pre-commit-config.yaml run
 
 run: install
   @bun run index.ts

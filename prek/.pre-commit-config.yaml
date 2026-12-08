@@ -25,5 +25,5 @@ repos:
         alias: es
         language: system
         entry: node node_modules/eslint/bin/eslint.js
-        args: [--max-warnings=0, --]
+        args: [--config, prek/eslint.config.mjs, --max-warnings=0, --]
         files: '\.[cm]?[jt]sx?$'
