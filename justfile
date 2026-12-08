@@ -1,16 +1,18 @@
 set shell := ["nu", "-c"]
 
+prek := "prek/.pre-commit-config.yaml"
+
 default: list
 
 install:
   @bun install
-  @prek -c prek/.pre-commit-config.yaml install
+  @prek --config {{prek}} install
 
 list:
   @just --list
 
 prek: install
-  @prek -с prek/.pre-commit-config.yaml run
+  @prek --config {{prek}} run
 
 run: install
   @bun run root/actual/index.ts
