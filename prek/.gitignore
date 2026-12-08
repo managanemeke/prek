@@ -4,5 +4,6 @@
 
 !/.pre-commit-config.yaml
 !/eslint.config.mjs
+!/files-limit.nu
 
 !/eslint/
