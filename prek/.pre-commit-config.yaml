@@ -22,6 +22,7 @@ repos:
     hooks:
       - id: files-limit
         name: Check files rules
+        alias: fl
         language: system
         entry: nu --no-config-file prek/files-limit.nu
         args: ["--limit", "13"]
