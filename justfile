@@ -10,7 +10,7 @@ list:
   @just --list
 
 prek: install
-  @prek --config prek/.pre-commit-config.yaml run
+  @prek -с prek/.pre-commit-config.yaml run
 
 run: install
   @bun run root/actual/index.ts
