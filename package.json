@@ -5,7 +5,7 @@
   "private": true,
   "type": "module",
   "exports": {
-    ".": "./index.ts"
+    ".": "./root/actual/index.ts"
   },
   "devDependencies": {
     "@stylistic/eslint-plugin": "6.0.1",

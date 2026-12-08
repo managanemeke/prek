@@ -8,8 +8,5 @@
 !readme.md
 !tsconfig.json
 
-!/index.test.ts
-!/index.ts
-
 !/prek/
 !/root/

@@ -10,7 +10,7 @@ import {
 test.each([
   ["shorter than the limit", "Hi", 3, "Hi"],
   ["exactly at the limit", "Hi", 2, "Hi"],
-  ["longer than the limit", "Halloween", 5, "Hall…"],
+  ["over the limit", "Halloween", 5, "Hall…"],
   ["one character", "Hello", 1, "…"],
   ["zero limit", "Hello", 0, ""],
   ["negative limit", "Hello", -2, ""],
