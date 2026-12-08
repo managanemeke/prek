@@ -18,5 +18,16 @@ def main [--limit: int] {
     }
     | flatten | uniq
 
-  $entries
+  let violations = $entries | group-by directory
+    | items {|directory, children|
+      {directory: $directory, count: ($children | length)}
+    }
+    | where count > $limit
+    | sort-by directory
+
+  for row in $violations {
+    let actual = $"($row.directory): ($row.count) entries"
+    print -e $"($actual), limit ($limit)"
+  }
+  if ($violations | is-not-empty) { exit 1 }
 }

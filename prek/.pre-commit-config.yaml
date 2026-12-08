@@ -20,6 +20,13 @@ repos:
         alias: sp
   - repo: local
     hooks:
+      - id: files-limit
+        name: Check files rules
+        language: system
+        entry: nu --no-config-file prek/files-limit.nu
+        args: ["--limit", "13"]
+        pass_filenames: false
+        always_run: true
       - id: ts-style
         name: Check eslint rules
         alias: es
