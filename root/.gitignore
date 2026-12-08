@@ -1,0 +1,12 @@
+*
+
+!.editorconfig
+!.gitattributes
+!.gitignore
+!justfile
+!package.json
+!readme.md
+!tsconfig.json
+
+!/actual/
+!/wishful/
