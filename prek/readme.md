@@ -35,6 +35,23 @@ To run only ESLint on a specific file:
 just prek/prek run es --files src/example.ts
 ```
 
+## install-prek-on-ubuntu
+
+```bash
+repo=https://github.com/j178/prek
+url=$repo/releases/download/v0.5.11
+curl --proto '=https' --tlsv1.2 -LsSf \
+  "$url/prek-installer.sh" | sh
+```
+
+## install-prek-on-windows
+
+```powershell
+$repo = 'https://github.com/j178/prek'
+$url = "$repo/releases/download/v0.5.11"
+irm "$url/prek-installer.ps1" | iex
+```
+
 ---
 
 [1]: https://github.com/j178/prek
