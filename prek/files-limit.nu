@@ -1,6 +1,26 @@
-def main [--limit: int] {
+def main [--limit: int, --scope: string = "all"] {
   if $limit == null {
     error make {msg: 'Missing --limit'}
+  }
+
+  let dirs = match $scope {
+    all => []
+    changed => {
+      ^git diff --cached --no-renames --name-only -z
+        | split row (char nul)
+        | where {|path| $path != "" }
+        | each {|path|
+          $"./($path)" | split row "/"
+            | drop | str join "/"
+        }
+        | uniq
+    }
+    _ => {
+      error make {msg: 'Use --scope all or changed'}
+    }
+  }
+  if $scope == "changed" and ($dirs | is-empty) {
+    return
   }
 
   let tracked = ^git ls-files -z
@@ -22,7 +42,11 @@ def main [--limit: int] {
     }
     | flatten | uniq
 
-  let violations = $entries | group-by directory
+  let violations = $entries
+    | where {|row|
+      $scope == "all" or $row.directory in $dirs
+    }
+    | group-by directory
     | items {|directory, children|
       {
         directory: $directory
