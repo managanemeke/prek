@@ -3,32 +3,32 @@ repos:
     rev: 3.11.1
     hooks:
       - id: editorconfig-checker
-        name: Check editorconfig rules
+        name: Editorconfig rules
         alias: ec
   - repo: https://github.com/managanemeke/sloc-sensor
     rev: 0.2.0
     hooks:
       - id: sloc-sensor
-        name: Check commit rules
+        name: Commit rules
         alias: cm
         args: ["--limit", "26"]
   - repo: https://github.com/mit-d/check-unicode
     rev: v0.6.0
     hooks:
       - id: check-unicode
-        name: Check unicode rules
+        name: Unicode rules
         alias: uc
         args: [--config, prek/.check-unicode.toml]
   - repo: https://github.com/codespell-project/codespell
     rev: v2.4.3
     hooks:
       - id: codespell
-        name: Check spelling rules
+        name: Spelling rules
         alias: sp
   - repo: local
     hooks:
       - id: files-limit
-        name: Check files rules
+        name: Files rules
         alias: fl
         language: system
         entry: nu --no-config-file prek/files-limit.nu
@@ -36,7 +36,7 @@ repos:
         pass_filenames: false
         always_run: true
       - id: ts-style
-        name: Check eslint rules
+        name: Eslint rules
         alias: es
         language: system
         entry: node node_modules/eslint/bin/eslint.js
