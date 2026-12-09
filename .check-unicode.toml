@@ -1,0 +1,19 @@
+[tool.check-unicode]
+allow-scripts = [
+  "Cyrillic",
+]
+allow-codepoints = [
+  "U+2116", #numero-sign
+  "U+2192", #rightwards-arrow
+  "U+2713", #check-mark
+  "U+2717", #ballot-x
+]
+
+[[tool.check-unicode.overrides]]
+files = [
+  """1_2_complete/2_create-program-aliases/\
+    sphinx/test/sanitize.ts""",
+]
+allow-codepoints = [
+  "U+200B", #zero-width-space
+]
