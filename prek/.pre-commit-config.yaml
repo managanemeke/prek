@@ -16,6 +16,8 @@ repos:
     rev: v0.6.0
     hooks:
       - id: check-unicode
+        name: Check unicode rules
+        alias: uc
         args: [--config, prek/.check-unicode.toml]
   - repo: https://github.com/codespell-project/codespell
     rev: v2.4.3
