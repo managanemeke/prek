@@ -32,7 +32,7 @@ repos:
         alias: fl
         language: system
         entry: nu --no-config-file prek/files-limit.nu
-        args: ["--limit", "13"]
+        args: ["--limit", "13", "--scope", "changed"]
         pass_filenames: false
         always_run: true
       - id: ts-style
