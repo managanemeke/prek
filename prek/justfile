@@ -1,0 +1,19 @@
+set shell := ["nu", "-c"]
+
+hooks := "prek/hooks.yaml"
+
+default: list
+
+install:
+  @npm install --prefix . --include=dev
+  @prek -C .. --config {{hooks}} install
+
+list:
+  @just --list
+
+[script("nu", "--no-config-file")]
+[positional-arguments]
+prek *args: install
+  def --wrapped main [...args: string] {
+    ^prek -C .. --config {{hooks}} ...$args
+  }

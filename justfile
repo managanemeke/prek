@@ -1,22 +1,15 @@
 set shell := ["nu", "-c"]
 
-prek := "prek/hooks.yaml"
+mod hooks 'prek/justfile'
+alias prek := hooks::prek
 
 default: list
 
-install:
+install: hooks::install
   @bun install
-  @prek --config {{prek}} install
 
 list:
   @just --list
-
-[script("nu", "--no-config-file")]
-[positional-arguments]
-prek *args: install
-  def --wrapped main [...args: string] {
-    ^prek --config {{prek}} ...$args
-  }
 
 run: install
   @bun run root/actual/index.ts
