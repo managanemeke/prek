@@ -1,11 +1,18 @@
+#exclude-all
 *
 
-!.gitignore
+#include-on-every-level
 !.editorconfig
+!.gitignore
+!justfile
+!package.json
+!readme.md
 
+#include-files-on-root-level
 !/.check-unicode.toml
 !/hooks.yaml
 !/eslint.config.mjs
 !/files-limit.nu
 
+#include-directories-on-root-level
 !/eslint/

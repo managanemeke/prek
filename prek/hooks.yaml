@@ -39,6 +39,6 @@ repos:
         name: Eslint
         alias: es
         language: system
-        entry: node node_modules/eslint/bin/eslint.js
+        entry: node prek/node_modules/eslint/bin/eslint.js
         args: [--config, prek/eslint.config.mjs, --max-warnings=0, --]
         files: '\.[cm]?[jt]sx?$'
