@@ -11,7 +11,7 @@ export const truncate = (
     return "";
   }
   return characters.slice(0, limit - 1).join("")
-    + "…";
+    + "\u2026";
 }
 
 if (import.meta.main) {
