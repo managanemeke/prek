@@ -4,7 +4,8 @@ import type {
 
 const rule: Rule.RuleModule = {
   create(context) {
-    const comments = context.sourceCode.getAllComments();
+    const comments =
+      context.sourceCode.getAllComments();
     for (const comment of comments) {
       if (comment.loc) {
         context.report({

@@ -14,6 +14,8 @@ function length(body: BlockStatement) {
   return last.end.line - first.start.line + 1;
 }
 
+const limit = 13;
+
 const rule: Rule.RuleModule = {
   create(context) {
     return {
@@ -21,9 +23,9 @@ const rule: Rule.RuleModule = {
         body: BlockStatement,
       ) {
         const lines = length(body);
-        const limit = 13;
         if (lines > limit) {
-          const message = `${lines} lines exceed ${limit}.`;
+          const message =
+            `${lines} lines exceed ${limit}.`;
           context.report({ node: body, message });
         }
       },
