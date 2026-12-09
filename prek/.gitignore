@@ -1,9 +1,10 @@
 *
 
 !.gitignore
+!.editorconfig
 
 !/.check-unicode.toml
-!/.pre-commit-config.yaml
+!/hooks.yaml
 !/eslint.config.mjs
 !/files-limit.nu
 

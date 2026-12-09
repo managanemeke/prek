@@ -1,6 +1,6 @@
 set shell := ["nu", "-c"]
 
-prek := "prek/.pre-commit-config.yaml"
+prek := "prek/hooks.yaml"
 
 default: list
 

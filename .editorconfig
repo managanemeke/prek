@@ -12,6 +12,3 @@ trim_trailing_whitespace = true
 [*.md]
 indent_size = unset
 trim_trailing_whitespace = false
-
-[.pre-commit-config.yaml]
-max_line_length = 150
