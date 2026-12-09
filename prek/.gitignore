@@ -2,6 +2,7 @@
 
 !.gitignore
 
+!/.check-unicode.toml
 !/.pre-commit-config.yaml
 !/eslint.config.mjs
 !/files-limit.nu
