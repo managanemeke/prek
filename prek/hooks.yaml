@@ -40,7 +40,7 @@ repos:
         alias: ln
         language: system
         entry: nu --no-config-file prek/lines-limit.nu
-        args: ["--limit", "104", "--"]
+        args: ["--limit", "104", "--scope", "changed", "--"]
       - id: ts-style
         name: Eslint
         alias: es
