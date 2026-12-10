@@ -13,6 +13,7 @@
 !/hooks.yaml
 !/eslint.config.mjs
 !/files-limit.nu
+!/lines-limit.nu
 
 #include-directories-on-root-level
 !/eslint/
